@@ -802,6 +802,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "foundry-cli"
+version = "0.1.0"
+dependencies = [
+ "clap",
+ "foundry-core",
+ "foundry-sdk",
+ "foundry-snapshot",
+ "foundry-workflow",
+ "serde_json",
+ "tokio",
+]
+
+[[package]]
 name = "foundry-core"
 version = "0.1.0"
 dependencies = [
@@ -879,6 +892,17 @@ dependencies = [
  "async-trait",
  "foundry-core",
  "serde",
+ "serde_json",
+ "tokio",
+]
+
+[[package]]
+name = "foundry-mcp-bin"
+version = "0.1.0"
+dependencies = [
+ "async-trait",
+ "foundry-mcp",
+ "foundry-sdk",
  "serde_json",
  "tokio",
 ]

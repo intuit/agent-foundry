@@ -1,0 +1,18 @@
+[package]
+name = "foundry-mcp-bin"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "foundry-mcp"
+path = "src/main.rs"
+# Reserve the foundry_mcp rustdoc path for the library.
+doc = false
+
+[dependencies]
+async-trait.workspace = true
+foundry-mcp.workspace = true
+foundry-sdk.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
