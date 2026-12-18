@@ -5,6 +5,8 @@ members = [
     "crates/foundry-engine",
     "crates/foundry-snapshot",
     "crates/foundry-auth",
+    "crates/foundry-workflow",
+    "crates/foundry-scheduler",
 ]
 
 [workspace.package]
@@ -15,6 +17,7 @@ authors = ["Agent Foundry Contributors"]
 
 [workspace.dependencies]
 async-trait = "0.1"
+base64 = "0.22"
 chrono = { version = "0.4", features = ["serde"] }
 hex = "0.4"
 http = "1.2"
@@ -39,3 +42,5 @@ foundry-core = { path = "crates/foundry-core" }
 foundry-engine = { path = "crates/foundry-engine" }
 foundry-snapshot = { path = "crates/foundry-snapshot" }
 foundry-auth = { path = "crates/foundry-auth" }
+foundry-workflow = { path = "crates/foundry-workflow" }
+foundry-scheduler = { path = "crates/foundry-scheduler" }

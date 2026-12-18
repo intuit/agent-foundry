@@ -671,6 +671,22 @@ dependencies = [
 ]
 
 [[package]]
+name = "foundry-scheduler"
+version = "0.1.0"
+dependencies = [
+ "async-trait",
+ "chrono",
+ "foundry-core",
+ "foundry-engine",
+ "foundry-snapshot",
+ "serde",
+ "serde_json",
+ "tokio",
+ "tracing",
+ "uuid",
+]
+
+[[package]]
 name = "foundry-snapshot"
 version = "0.1.0"
 dependencies = [
@@ -685,6 +701,27 @@ dependencies = [
  "tokio",
  "tracing",
  "uuid",
+]
+
+[[package]]
+name = "foundry-workflow"
+version = "0.1.0"
+dependencies = [
+ "async-trait",
+ "base64 0.22.1",
+ "chrono",
+ "foundry-auth",
+ "foundry-core",
+ "foundry-engine",
+ "foundry-snapshot",
+ "reqwest",
+ "serde",
+ "serde_json",
+ "tokio",
+ "tracing",
+ "url",
+ "uuid",
+ "wat",
 ]
 
 [[package]]

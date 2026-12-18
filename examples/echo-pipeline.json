@@ -1,0 +1,8 @@
+{
+  "name": "echo-pipeline",
+  "nodes": [
+    { "name": "first", "ingot": "echo" },
+    { "name": "second", "ingot": "echo" }
+  ],
+  "edges": [{ "from": "first", "to": "second" }]
+}
