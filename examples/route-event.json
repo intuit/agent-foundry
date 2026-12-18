@@ -1,0 +1,12 @@
+{
+  "name": "route-event",
+  "nodes": [
+    { "name": "measure", "ingot": "payload-budget" },
+    { "name": "inline", "ingot": "echo", "input": { "queue": "inline" } },
+    { "name": "batch", "ingot": "echo", "input": { "queue": "batch" } }
+  ],
+  "edges": [
+    { "from": "measure", "to": "inline", "when": "$.steps.measure.output.large == false" },
+    { "from": "measure", "to": "batch", "when": "$.steps.measure.output.large == true" }
+  ]
+}
