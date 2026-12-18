@@ -671,6 +671,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "foundry-preview"
+version = "0.1.0"
+dependencies = [
+ "async-trait",
+ "chrono",
+ "foundry-core",
+ "regex",
+ "serde",
+ "serde_json",
+ "tokio",
+ "uuid",
+]
+
+[[package]]
 name = "foundry-scheduler"
 version = "0.1.0"
 dependencies = [
@@ -704,6 +718,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "foundry-staging"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+ "foundry-core",
+ "foundry-snapshot",
+ "foundry-workflow",
+ "serde",
+ "serde_json",
+ "tokio",
+ "uuid",
+]
+
+[[package]]
 name = "foundry-workflow"
 version = "0.1.0"
 dependencies = [
@@ -722,6 +750,18 @@ dependencies = [
  "url",
  "uuid",
  "wat",
+]
+
+[[package]]
+name = "foundry-workspace"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+ "foundry-core",
+ "regex",
+ "serde",
+ "serde_json",
+ "uuid",
 ]
 
 [[package]]

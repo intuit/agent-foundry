@@ -1,0 +1,17 @@
+[package]
+name = "foundry-staging"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+chrono.workspace = true
+foundry-core.workspace = true
+foundry-snapshot.workspace = true
+foundry-workflow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+tokio.workspace = true

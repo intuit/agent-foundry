@@ -7,6 +7,9 @@ members = [
     "crates/foundry-auth",
     "crates/foundry-workflow",
     "crates/foundry-scheduler",
+    "crates/foundry-staging",
+    "crates/foundry-workspace",
+    "crates/foundry-preview",
 ]
 
 [workspace.package]
@@ -44,3 +47,6 @@ foundry-snapshot = { path = "crates/foundry-snapshot" }
 foundry-auth = { path = "crates/foundry-auth" }
 foundry-workflow = { path = "crates/foundry-workflow" }
 foundry-scheduler = { path = "crates/foundry-scheduler" }
+foundry-staging = { path = "crates/foundry-staging" }
+foundry-workspace = { path = "crates/foundry-workspace" }
+foundry-preview = { path = "crates/foundry-preview" }
