@@ -1,0 +1,27 @@
+[servers.foundry]
+# The host supplies the endpoint when it creates the bridge.
+url = "https://foundry.invalid/mcp"
+auth = "session"
+discover = false
+
+[servers.foundry.tools.preview_publish]
+description = "Publish a snapshot of the current preview."
+initiator = "principal"
+mutating = true
+bind = { app = "scope.app" }
+parameters = { type = "object", properties = {} }
+
+[servers.foundry.tools.preview_rollback]
+description = "Restore a previous snapshot as a new publish."
+initiator = "principal"
+mutating = true
+bind = { app = "scope.app" }
+parameters = { type = "object", properties = { to_version = { type = "integer", minimum = 1, maximum = 2147483647 } }, required = ["to_version"] }
+arg_descriptions = { to_version = "The publish version to restore." }
+
+[servers.foundry.tools.preview_publishes]
+description = "List the app's publish and rollback history."
+initiator = "either"
+mutating = false
+bind = { app = "scope.app" }
+parameters = { type = "object", properties = {} }

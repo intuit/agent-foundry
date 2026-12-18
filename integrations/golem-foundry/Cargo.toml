@@ -1,0 +1,16 @@
+[package]
+name = "golem-foundry"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+description = "App-scoped preview publishing for the Golem MCP bridge"
+
+[dependencies]
+anyhow.workspace = true
+golem-core.workspace = true
+golem-mcp.workspace = true
+url.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
