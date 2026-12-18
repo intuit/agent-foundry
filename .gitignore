@@ -1,0 +1,29 @@
+# Cargo, local development and coverage
+target/
+*.profraw
+*.profdata
+node_modules/
+dist/
+
+# Credentials and local configuration
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local state
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+
+# Editors and operating systems
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+.DS_Store
