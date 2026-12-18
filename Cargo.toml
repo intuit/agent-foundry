@@ -3,6 +3,8 @@ resolver = "2"
 members = [
     "crates/foundry-core",
     "crates/foundry-engine",
+    "crates/foundry-snapshot",
+    "crates/foundry-auth",
 ]
 
 [workspace.package]
@@ -15,12 +17,15 @@ authors = ["Agent Foundry Contributors"]
 async-trait = "0.1"
 chrono = { version = "0.4", features = ["serde"] }
 hex = "0.4"
+http = "1.2"
+jsonwebtoken = "9.3"
 lru = "0.16"
 regex = "1.11"
 reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 sha2 = "0.10"
+sqlx = { version = "0.8", features = ["runtime-tokio", "tls-rustls", "sqlite", "postgres", "chrono", "json"] }
 thiserror = "2.0"
 tokio = { version = "1.45", features = ["full"] }
 tracing = "0.1"
@@ -32,3 +37,5 @@ wat = "1.225"
 
 foundry-core = { path = "crates/foundry-core" }
 foundry-engine = { path = "crates/foundry-engine" }
+foundry-snapshot = { path = "crates/foundry-snapshot" }
+foundry-auth = { path = "crates/foundry-auth" }
