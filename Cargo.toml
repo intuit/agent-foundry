@@ -10,6 +10,10 @@ members = [
     "crates/foundry-staging",
     "crates/foundry-workspace",
     "crates/foundry-preview",
+    "crates/foundry-mcp",
+    "crates/foundry-gateway",
+    "crates/foundry-sdk",
+    "crates/foundry-server",
 ]
 
 [workspace.package]
@@ -20,8 +24,11 @@ authors = ["Agent Foundry Contributors"]
 
 [workspace.dependencies]
 async-trait = "0.1"
+axum = { version = "0.8", features = ["macros", "ws"] }
 base64 = "0.22"
 chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4.5", features = ["derive", "env"] }
+futures = "0.3"
 hex = "0.4"
 http = "1.2"
 jsonwebtoken = "9.3"
@@ -34,7 +41,10 @@ sha2 = "0.10"
 sqlx = { version = "0.8", features = ["runtime-tokio", "tls-rustls", "sqlite", "postgres", "chrono", "json"] }
 thiserror = "2.0"
 tokio = { version = "1.45", features = ["full"] }
+tokio-stream = { version = "0.1", features = ["sync"] }
+tower = { version = "0.5", features = ["util"] }
 tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
 url = "2.5"
 uuid = { version = "1.16", features = ["v4", "serde"] }
 wasmtime = { version = "51", default-features = false, features = ["cranelift", "runtime", "async", "std", "wat", "parallel-compilation", "component-model"] }
@@ -50,3 +60,6 @@ foundry-scheduler = { path = "crates/foundry-scheduler" }
 foundry-staging = { path = "crates/foundry-staging" }
 foundry-workspace = { path = "crates/foundry-workspace" }
 foundry-preview = { path = "crates/foundry-preview" }
+foundry-mcp = { path = "crates/foundry-mcp" }
+foundry-gateway = { path = "crates/foundry-gateway" }
+foundry-sdk = { path = "crates/foundry-sdk" }

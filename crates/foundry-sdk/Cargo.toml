@@ -1,0 +1,15 @@
+[package]
+name = "foundry-sdk"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+base64.workspace = true
+foundry-core.workspace = true
+foundry-snapshot.workspace = true
+foundry-workflow.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
